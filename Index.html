@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tutorial de Desarrollo Móvil</title>
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     ENCABEZADO
+===================================================== -->
+
+<header class="header">
+
+    <div class="logo">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+
+        <div>
+            <h1>Tutorial DevMobile</h1>
+            <span>Desarrollo de aplicaciones móviles</span>
+        </div>
+    </div>
+
+    <button id="menuBtn" class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="navbar">
+        <a href="#inicio">Inicio</a>
+        <a href="#temas">Temas</a>
+        <a href="#referencias">Referencias</a>
+
+        <button id="darkModeBtn" class="dark-btn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+
+</header>
+
+
+<!-- =====================================================
+     BARRA DE PROGRESO
+===================================================== -->
+
+<div class="progress-container">
+    <div id="progressBar"></div>
+</div>
+
+
+<!-- =====================================================
+     INICIO
+===================================================== -->
+
+<main>
+
+<section id="inicio" class="hero">
+
+    <div class="hero-content">
+
+        <span class="badge">
+            <i class="fa-solid fa-code"></i>
+            Tutorial de programación móvil
+        </span>
+
+        <h2>
+            Desarrollo de
+            <span>Aplicaciones Móviles</span>
+        </h2>
+
+        <p>
+            Aprende de manera sencilla los principales conceptos
+            relacionados con el desarrollo de aplicaciones móviles.
+        </p>
+
+        <a href="#temas" class="main-button">
+            Explorar temas
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </div>
+
+    <div class="phone">
+        <div class="phone-screen">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h3>App Mobile</h3>
+            <p>Aprende · Diseña · Programa</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     MENÚ DE TEMAS
+===================================================== -->
+
+<section id="temas" class="topics">
+
+    <div class="section-title">
+        <span>CONTENIDO DEL TUTORIAL</span>
+
+        <h2>
+            Explora los
+            <strong>temas</strong>
+        </h2>
+
+        <p>
+            Selecciona un tema para consultar toda la información.
+        </p>
+    </div>
+
+
+    <div class="topic-grid">
+
+        <!-- TEMA 1 -->
+
+        <a href="#control-versiones" class="topic-card">
+
+            <div class="icon purple">
+                <i class="fa-solid fa-code-branch"></i>
+            </div>
+
+            <div>
+                <span>TEMA 01</span>
+                <h3>Control de versiones</h3>
+
+                <p>
+                    Versiones, cambios, rastreo y gestión de proyectos.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+
+        <!-- TEMA 2 -->
+
+        <a href="#persistencia" class="topic-card">
+
+            <div class="icon blue">
+                <i class="fa-solid fa-database"></i>
+            </div>
+
+            <div>
+                <span>TEMA 02</span>
+                <h3>Persistencia y acceso a datos</h3>
+
+                <p>
+                    Archivos, bases de datos, SQLite y servicios web.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+
+        <!-- TEMA 3 -->
+
+        <a href="#sensores" class="topic-card">
+
+            <div class="icon green">
+                <i class="fa-solid fa-microchip"></i>
+            </div>
+
+            <div>
+                <span>TEMA 03</span>
+                <h3>Gestión de sensores</h3>
+
+                <p>
+                    Tipos de sensores y procesamiento de información.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+
+        <!-- TEMA 4 -->
+
+        <a href="#multimedia" class="topic-card">
+
+            <div class="icon pink">
+                <i class="fa-solid fa-photo-film"></i>
+            </div>
+
+            <div>
+                <span>TEMA 04</span>
+                <h3>Recursos multimedia</h3>
+
+                <p>
+                    Imágenes, audio, video, animaciones y recursos visuales.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+
+        <!-- TEMA 5 -->
+
+        <a href="#servicios" class="topic-card">
+
+            <div class="icon orange">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+            <div>
+                <span>TEMA 05</span>
+                <h3>Servicios y notificaciones</h3>
+
+                <p>
+                    Tareas en segundo plano, notificaciones y nube.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+
+        <!-- TEMA 6 -->
+
+        <a href="#librerias" class="topic-card">
+
+            <div class="icon cyan">
+                <i class="fa-solid fa-toolbox"></i>
+            </div>
+
+            <div>
+                <span>TEMA 06</span>
+                <h3>Librerías y toolkits</h3>
+
+                <p>
+                    Herramientas y funciones para desarrollar aplicaciones.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+
+        <!-- TEMA 7 -->
+
+        <a href="#seguridad" class="topic-card">
+
+            <div class="icon red">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <div>
+                <span>TEMA 07</span>
+                <h3>Depuración y seguridad</h3>
+
+                <p>
+                    Errores, herramientas de depuración y seguridad.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 1
+===================================================== -->
+
+<section id="control-versiones" class="content-section purple-section">
+
+    <div class="content-header">
+
+        <div class="number">01</div>
+
+        <div>
+            <span>CONTROL DE VERSIONES</span>
+
+            <h2>
+                Control de versiones
+            </h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-circle-info"></i>
+                ¿Qué es?
+            </h3>
+
+            <p>
+                El control de versiones es un sistema que permite registrar,
+                organizar y administrar los cambios realizados en los archivos
+                de un proyecto durante su desarrollo.
+            </p>
+
+            <p>
+                Permite conocer qué cambios se realizaron, quién los hizo,
+                cuándo se realizaron y recuperar versiones anteriores cuando
+                sea necesario.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-layer-group"></i>
+                ¿Cuáles son?
+            </h3>
+
+            <p>
+                Los sistemas de control de versiones pueden ser:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Git:</strong> sistema distribuido que permite
+                    controlar los cambios de un proyecto.
+                </li>
+
+                <li>
+                    <strong>Subversion (SVN):</strong> sistema centralizado
+                    donde existe un repositorio principal.
+                </li>
+
+                <li>
+                    <strong>Mercurial:</strong> sistema distribuido utilizado
+                    para administrar diferentes versiones de proyectos.
+                </li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-list-check"></i>
+                Características
+            </h3>
+
+            <ul>
+                <li>Registra los cambios realizados.</li>
+                <li>Permite recuperar versiones anteriores.</li>
+                <li>Facilita el trabajo colaborativo.</li>
+                <li>Permite crear ramas de desarrollo.</li>
+                <li>Ayuda a identificar errores.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-plus"></i>
+                Ventajas
+            </h3>
+
+            <ul>
+                <li>Evita perder información.</li>
+                <li>Permite trabajar en equipo.</li>
+                <li>Facilita el seguimiento de cambios.</li>
+                <li>Permite regresar a versiones anteriores.</li>
+                <li>Mejora la organización del proyecto.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-minus"></i>
+                Desventajas
+            </h3>
+
+            <ul>
+                <li>Requiere aprender su funcionamiento.</li>
+                <li>Puede generar conflictos entre cambios.</li>
+                <li>Una mala organización puede complicar el proyecto.</li>
+                <li>Algunos sistemas requieren configuración adicional.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-gears"></i>
+                ¿Cómo funciona?
+            </h3>
+
+            <p>
+                El desarrollador realiza modificaciones en los archivos
+                del proyecto. El sistema registra esos cambios mediante
+                versiones o confirmaciones.
+            </p>
+
+            <div class="process">
+
+                <div>
+                    <b>01</b>
+                    <span>Modificar</span>
+                </div>
+
+                <div>
+                    <b>02</b>
+                    <span>Registrar</span>
+                </div>
+
+                <div>
+                    <b>03</b>
+                    <span>Guardar versión</span>
+                </div>
+
+                <div>
+                    <b>04</b>
+                    <span>Compartir</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Rastreo y gestión de cambios
+            </h3>
+
+            <p>
+                El control de versiones permite rastrear los cambios de
+                un proyecto. De esta manera se puede consultar el historial,
+                saber qué archivo fue modificado y recuperar una versión
+                anterior si aparece algún problema.
+            </p>
+
+            <p>
+                También facilita la gestión de cambios porque varios
+                desarrolladores pueden trabajar en diferentes partes del
+                proyecto sin perder el trabajo realizado.
+            </p>
+
+        </article>
+
+
+        <article class="example-card full">
+
+            <h3>
+                <i class="fa-brands fa-git-alt"></i>
+                Ejemplo
+            </h3>
+
+            <p>
+                Un estudiante crea una aplicación y guarda una primera
+                versión. Después modifica el menú y posteriormente agrega
+                un sistema de inicio de sesión. Si la última modificación
+                provoca un error, puede regresar a una versión anterior
+                utilizando el control de versiones.
+            </p>
+
+        </article>
+
+    </div>
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 2
+===================================================== -->
+
+<section id="persistencia" class="content-section blue-section">
+
+    <div class="content-header">
+
+        <div class="number">02</div>
+
+        <div>
+            <span>PERSISTENCIA Y ACCESO A DATOS</span>
+
+            <h2>
+                Persistencia y acceso a datos
+            </h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-circle-info"></i>
+                Definición
+            </h3>
+
+            <p>
+                La persistencia de datos consiste en conservar información
+                para que permanezca disponible después de cerrar o reiniciar
+                una aplicación.
+            </p>
+
+            <p>
+                El acceso a datos es el proceso mediante el cual una aplicación
+                puede guardar, consultar, modificar y eliminar información.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Características</h3>
+
+            <ul>
+                <li>Conserva información.</li>
+                <li>Permite consultar datos.</li>
+                <li>Permite modificar información.</li>
+                <li>Facilita el acceso a datos.</li>
+                <li>Puede utilizar almacenamiento local o remoto.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Archivos</h3>
+
+            <p>
+                Los archivos permiten guardar información directamente
+                en el dispositivo.
+            </p>
+
+            <p>
+                Son útiles para configuraciones, documentos, preferencias
+                y otros datos que no necesitan una estructura compleja.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Bases de datos locales</h3>
+
+            <p>
+                Permiten almacenar información directamente en el dispositivo.
+                Un ejemplo común en aplicaciones móviles es SQLite.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Servicios web</h3>
+
+            <p>
+                Permiten almacenar o consultar información mediante un
+                servidor remoto conectado a Internet.
+            </p>
+
+            <p>
+                Una aplicación móvil puede comunicarse con estos servicios
+                mediante APIs.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Tipos de datos almacenables
+            </h3>
+
+            <ul class="two-columns">
+
+                <li>Preferencias de usuario.</li>
+                <li>Datos de inicio de sesión.</li>
+                <li>Configuraciones.</li>
+                <li>Documentos.</li>
+                <li>Imágenes.</li>
+                <li>Información de usuarios.</li>
+                <li>Registros.</li>
+                <li>Datos obtenidos de servicios web.</li>
+
+            </ul>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Mecanismos de control de acceso
+            </h3>
+
+            <p>
+                Para trabajar con datos en aplicaciones móviles existen
+                diferentes mecanismos.
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Biblioteca de clases:</strong>
+                    conjunto de clases y funciones que facilitan
+                    determinadas tareas.
+                </li>
+
+                <li>
+                    <strong>Clases de SQLite:</strong>
+                    permiten trabajar con bases de datos SQLite.
+                </li>
+
+                <li>
+                    <strong>Mapeo relacional de objetos:</strong>
+                    permite relacionar objetos de una aplicación con
+                    información almacenada en tablas de una base de datos.
+                </li>
+
+            </ul>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Autenticación y consumo de servicios web
+            </h3>
+
+            <p>
+                La autenticación permite verificar la identidad de un usuario
+                antes de permitirle acceder a determinados recursos.
+            </p>
+
+            <p>
+                Después de autenticarse, una aplicación puede consumir
+                servicios web para consultar, enviar, modificar o eliminar
+                información mediante Internet.
+            </p>
+
+            <div class="process">
+
+                <div>
+                    <b>01</b>
+                    <span>Iniciar sesión</span>
+                </div>
+
+                <div>
+                    <b>02</b>
+                    <span>Verificar usuario</span>
+                </div>
+
+                <div>
+                    <b>03</b>
+                    <span>Solicitar datos</span>
+                </div>
+
+                <div>
+                    <b>04</b>
+                    <span>Recibir respuesta</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="example-card full">
+
+            <h3>Ejemplo</h3>
+
+            <p>
+                Una aplicación escolar puede guardar localmente las
+                preferencias del estudiante y utilizar una base de datos
+                remota para consultar sus materias, calificaciones o
+                información de su cuenta.
+            </p>
+
+        </article>
+
+    </div>
+
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 3
+===================================================== -->
+
+<section id="sensores" class="content-section green-section">
+
+    <div class="content-header">
+
+        <div class="number">03</div>
+
+        <div>
+            <span>GESTIÓN DE SENSORES</span>
+
+            <h2>Gestión de sensores</h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-circle-info"></i>
+                Definición de sensores
+            </h3>
+
+            <p>
+                Los sensores son componentes que permiten a un dispositivo
+                detectar y medir diferentes condiciones del entorno o del
+                propio dispositivo.
+            </p>
+
+            <p>
+                La información obtenida por un sensor puede ser utilizada
+                por una aplicación para realizar diferentes acciones.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Tipos de sensores</h3>
+
+            <ul>
+                <li>Acelerómetro.</li>
+                <li>Giroscopio.</li>
+                <li>Sensor de proximidad.</li>
+                <li>Sensor de luz.</li>
+                <li>GPS o ubicación.</li>
+                <li>Magnetómetro.</li>
+                <li>Sensor de temperatura.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Acelerómetro</h3>
+
+            <p>
+                Permite detectar cambios de movimiento y aceleración
+                del dispositivo.
+            </p>
+
+            <p>
+                Puede utilizarse en juegos, aplicaciones deportivas
+                y funciones que necesitan detectar movimiento.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Giroscopio</h3>
+
+            <p>
+                Permite detectar cambios de orientación y rotación
+                del dispositivo.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>Sensor de proximidad</h3>
+
+            <p>
+                Detecta si existe un objeto cerca del dispositivo.
+                Es utilizado, por ejemplo, en funciones relacionadas
+                con llamadas.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Proceso de gestión de sensores
+            </h3>
+
+            <div class="process">
+
+                <div>
+                    <b>01</b>
+                    <span>Habilitación</span>
+                </div>
+
+                <div>
+                    <b>02</b>
+                    <span>Obtención</span>
+                </div>
+
+                <div>
+                    <b>03</b>
+                    <span>Procesamiento</span>
+                </div>
+
+            </div>
+
+            <p>
+                Primero se habilita o solicita el acceso al sensor.
+                Después se obtiene la información proporcionada por este.
+                Finalmente, la aplicación procesa los datos para realizar
+                una acción determinada.
+            </p>
+
+        </article>
+
+    </div>
+
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 4
+===================================================== -->
+
+<section id="multimedia" class="content-section pink-section">
+
+    <div class="content-header">
+
+        <div class="number">04</div>
+
+        <div>
+            <span>USO DE RECURSOS MULTIMEDIA</span>
+
+            <h2>Recursos multimedia</h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-circle-info"></i>
+                Definición
+            </h3>
+
+            <p>
+                Los recursos multimedia son elementos digitales que permiten
+                incorporar contenido visual, sonoro y dinámico dentro
+                de una aplicación móvil.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-image"></i>
+                Imágenes
+            </h3>
+
+            <p>
+                Se utilizan para mostrar fotografías, iconos, ilustraciones,
+                botones, fondos y otros elementos visuales.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-volume-high"></i>
+                Audio
+            </h3>
+
+            <p>
+                Permite incorporar música, sonidos, efectos y grabaciones
+                dentro de una aplicación.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-video"></i>
+                Video
+            </h3>
+
+            <p>
+                Permite mostrar contenido audiovisual dentro de la aplicación.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Animaciones
+            </h3>
+
+            <p>
+                Permiten crear movimiento en elementos de la interfaz
+                para hacer la aplicación más atractiva e interactiva.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Elementos de la estructura de proyectos
+            </h3>
+
+            <p>
+                Los proyectos móviles normalmente organizan los recursos
+                multimedia dentro de carpetas específicas para facilitar
+                su localización y mantenimiento.
+            </p>
+
+            <ul>
+                <li>Imágenes.</li>
+                <li>Audio.</li>
+                <li>Video.</li>
+                <li>Animaciones.</li>
+                <li>Iconos.</li>
+                <li>Otros recursos visuales.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Componentes de software
+            </h3>
+
+            <p>
+                Las aplicaciones móviles utilizan componentes de software
+                que permiten cargar, reproducir, mostrar y administrar
+                los recursos multimedia.
+            </p>
+
+            <p>
+                Estos componentes ayudan a integrar imágenes, sonidos,
+                videos y animaciones dentro de las diferentes pantallas
+                de la aplicación.
+            </p>
+
+        </article>
+
+    </div>
+
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 5
+===================================================== -->
+
+<section id="servicios" class="content-section orange-section">
+
+    <div class="content-header">
+
+        <div class="number">05</div>
+
+        <div>
+            <span>SERVICIOS Y NOTIFICACIONES</span>
+
+            <h2>Servicios y notificaciones</h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card full">
+
+            <h3>Definición</h3>
+
+            <p>
+                Los servicios y notificaciones permiten que una aplicación
+                realice determinadas tareas y mantenga informado al usuario
+                incluso cuando no está interactuando directamente con ella.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                Tareas en segundo plano
+            </h3>
+
+            <p>
+                Son actividades que una aplicación puede realizar mientras
+                el usuario utiliza otra parte de la aplicación o incluso
+                cuando no está observando directamente esa actividad.
+            </p>
+
+            <p>
+                Por ejemplo, actualizar información o procesar determinadas
+                operaciones.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                Notificaciones
+            </h3>
+
+            <p>
+                Son mensajes que permiten informar al usuario sobre
+                acontecimientos o actividades relacionadas con una aplicación.
+            </p>
+
+            <p>
+                Pueden aparecer en el dispositivo para avisar sobre
+                información importante.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Proceso de implementación
+            </h3>
+
+            <div class="process">
+
+                <div>
+                    <b>01</b>
+                    <span>Proveer contenido</span>
+                </div>
+
+                <div>
+                    <b>02</b>
+                    <span>Ejecutar tarea</span>
+                </div>
+
+                <div>
+                    <b>03</b>
+                    <span>Generar notificación</span>
+                </div>
+
+            </div>
+
+            <p>
+                Primero se prepara el contenido que se desea procesar.
+                Después se ejecuta la tarea correspondiente y finalmente
+                se puede enviar una notificación al usuario.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Servicios de computación en la nube
+            </h3>
+
+            <p>
+                La computación en la nube permite utilizar recursos y
+                servicios disponibles mediante Internet.
+            </p>
+
+            <p>
+                En aplicaciones móviles puede utilizarse para almacenar
+                información, procesar datos, autenticar usuarios,
+                proporcionar servicios web y sincronizar información.
+            </p>
+
+        </article>
+
+    </div>
+
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 6
+===================================================== -->
+
+<section id="librerias" class="content-section cyan-section">
+
+    <div class="content-header">
+
+        <div class="number">06</div>
+
+        <div>
+            <span>LIBRERÍAS Y TOOLKITS</span>
+
+            <h2>Librerías y toolkits para desarrollo móvil</h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card full">
+
+            <h3>
+                ¿Qué es una librería?
+            </h3>
+
+            <p>
+                Una librería es un conjunto de código, funciones, clases
+                o componentes que pueden utilizarse para facilitar el
+                desarrollo de una aplicación.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                ¿Qué es un toolkit?
+            </h3>
+
+            <p>
+                Un toolkit es un conjunto de herramientas que ayuda a
+                desarrollar aplicaciones proporcionando componentes,
+                utilidades y recursos para realizar diferentes tareas.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                Librerías especializadas
+            </h3>
+
+            <p>
+                Existen librerías especializadas para diferentes funciones,
+                como interfaces gráficas, conexión con servicios web,
+                almacenamiento de datos, multimedia, mapas y sensores.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                Ejemplos de librerías
+            </h3>
+
+            <ul>
+                <li>Librerías para interfaces.</li>
+                <li>Librerías de bases de datos.</li>
+                <li>Librerías de conexión a APIs.</li>
+                <li>Librerías multimedia.</li>
+                <li>Librerías para sensores.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Diferencia entre librería y toolkit
+            </h3>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Librería</th>
+                        <th>Toolkit</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>
+                            Se enfoca en proporcionar funciones o componentes
+                            específicos.
+                        </td>
+
+                        <td>
+                            Puede incluir varias herramientas para desarrollar
+                            diferentes partes de una aplicación.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            Puede utilizarse para resolver una tarea concreta.
+                        </td>
+
+                        <td>
+                            Puede proporcionar un conjunto más amplio
+                            de recursos.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </article>
+
+    </div>
+
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     TEMA 7
+===================================================== -->
+
+<section id="seguridad" class="content-section red-section">
+
+    <div class="content-header">
+
+        <div class="number">07</div>
+
+        <div>
+            <span>DEPURACIÓN Y SEGURIDAD</span>
+
+            <h2>Depuración y seguridad</h2>
+        </div>
+
+    </div>
+
+
+    <div class="info-grid">
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-bug"></i>
+                ¿Qué es la depuración?
+            </h3>
+
+            <p>
+                La depuración es el proceso de localizar, analizar y
+                solucionar errores que aparecen durante el desarrollo
+                o funcionamiento de una aplicación.
+            </p>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                <i class="fa-solid fa-shield-halved"></i>
+                ¿Qué es la seguridad?
+            </h3>
+
+            <p>
+                La seguridad en aplicaciones móviles consiste en aplicar
+                medidas para proteger la información, los usuarios,
+                los dispositivos y los recursos de la aplicación.
+            </p>
+
+            <p>
+                Su objetivo es reducir riesgos como accesos no autorizados,
+                pérdida de información o exposición de datos.
+            </p>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                Herramientas de depuración
+            </h3>
+
+            <ul>
+
+                <li>
+                    <strong>Consola:</strong>
+                    permite observar mensajes y errores.
+                </li>
+
+                <li>
+                    <strong>Depurador:</strong>
+                    permite analizar la ejecución del programa.
+                </li>
+
+                <li>
+                    <strong>Puntos de interrupción:</strong>
+                    permiten detener temporalmente la ejecución para
+                    revisar el estado del programa.
+                </li>
+
+                <li>
+                    <strong>Inspección:</strong>
+                    permite revisar variables y procesos.
+                </li>
+
+            </ul>
+
+        </article>
+
+
+        <article class="info-card">
+
+            <h3>
+                Seguridad en aplicaciones
+            </h3>
+
+            <ul>
+                <li>Proteger los datos del usuario.</li>
+                <li>Controlar los permisos.</li>
+                <li>Utilizar autenticación.</li>
+                <li>Validar la información recibida.</li>
+                <li>Proteger las comunicaciones.</li>
+                <li>Mantener actualizado el software.</li>
+            </ul>
+
+        </article>
+
+
+        <article class="info-card full">
+
+            <h3>
+                Referencias
+            </h3>
+
+            <p>
+                Para ampliar los conocimientos sobre desarrollo móvil,
+                depuración y seguridad se pueden consultar las
+                documentaciones oficiales de las tecnologías utilizadas
+                durante el desarrollo.
+            </p>
+
+            <div class="references">
+
+                <a href="https://developer.android.com/"
+                   target="_blank">
+                    <i class="fa-brands fa-android"></i>
+                    Android Developers
+                </a>
+
+                <a href="https://developer.apple.com/"
+                   target="_blank">
+                    <i class="fa-brands fa-apple"></i>
+                    Apple Developer
+                </a>
+
+                <a href="https://git-scm.com/doc"
+                   target="_blank">
+                    <i class="fa-brands fa-git-alt"></i>
+                    Git Documentation
+                </a>
+
+                <a href="https://developer.mozilla.org/"
+                   target="_blank">
+                    <i class="fa-brands fa-firefox"></i>
+                    MDN Web Docs
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <a href="#temas" class="back-button">
+        <i class="fa-solid fa-arrow-up"></i>
+        Volver al menú de temas
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     REFERENCIAS GENERALES
+===================================================== -->
+
+<section id="referencias" class="references-section">
+
+    <div class="section-title">
+
+        <span>FUENTES DE CONSULTA</span>
+
+        <h2>
+            Referencias
+        </h2>
+
+        <p>
+            Sitios oficiales para consultar información relacionada
+            con programación y desarrollo de aplicaciones.
+        </p>
+
+    </div>
+
+
+    <div class="reference-grid">
+
+        <a href="https://developer.android.com/"
+           target="_blank"
+           class="reference-card">
+
+            <i class="fa-brands fa-android"></i>
+
+            <h3>Android Developers</h3>
+
+            <p>
+                Documentación oficial para desarrollo Android.
+            </p>
+
+        </a>
+
+
+        <a href="https://developer.apple.com/"
+           target="_blank"
+           class="reference-card">
+
+            <i class="fa-brands fa-apple"></i>
+
+            <h3>Apple Developer</h3>
+
+            <p>
+                Recursos oficiales para desarrollo de aplicaciones Apple.
+            </p>
+
+        </a>
+
+
+        <a href="https://git-scm.com/doc"
+           target="_blank"
+           class="reference-card">
+
+            <i class="fa-brands fa-git-alt"></i>
+
+            <h3>Git</h3>
+
+            <p>
+                Documentación oficial del sistema de control de versiones.
+            </p>
+
+        </a>
+
+
+        <a href="https://developer.mozilla.org/"
+           target="_blank"
+           class="reference-card">
+
+            <i class="fa-brands fa-firefox"></i>
+
+            <h3>MDN Web Docs</h3>
+
+            <p>
+                Documentación sobre HTML, CSS y JavaScript.
+            </p>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =====================================================
+     PIE DE PÁGINA
+===================================================== -->
+
+<footer>
+
+    <div class="footer-logo">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+        <span>Tutorial DevMobile</span>
+    </div>
+
+    <p>
+        Tutorial de desarrollo de aplicaciones móviles
+    </p>
+
+    <p class="copyright">
+        © 2026 - Proyecto académico
+    </p>
+
+</footer>
+
+
+<!-- BOTÓN VOLVER ARRIBA -->
+
+<button id="topBtn" class="top-button">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
